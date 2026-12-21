@@ -4,6 +4,8 @@ Verification package v1.0.0 for [Atsuo Sadahiro, Hexagon 2612.05523v1](https://h
 
 The submitted main.tex is paired with the separate numerical checks from the F160 RC2 review. The submitted ZIP contained only main.tex. See the paper for proofs and the disclosure of AI assistance.
 
+[Zenodo archive v1.0.0](https://doi.org/10.5281/zenodo.25506221)
+
 ## Reproduce
 
 Extract QSPACE-Foundations-P2-v1.0.0.zip into a fresh directory. In that directory, use Python 3.12 (tested with 3.12.16) in a fresh virtual environment with assertions enabled.
